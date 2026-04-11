@@ -24,7 +24,15 @@
     <model name="ground_plane">
       <static>true</static>
       <link name="link">
-        <collision name="collision"><geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry></collision>
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+          <surface>
+            <contact>
+              <category_bitmask>0x01</category_bitmask>
+              <collide_bitmask>0xFF</collide_bitmask>
+            </contact>
+          </surface>
+        </collision>
         <visual name="visual">
           <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
           <material><ambient>0.8 0.8 0.8 1</ambient><diffuse>0.8 0.8 0.8 1</diffuse></material>
@@ -40,7 +48,7 @@
         <collision name="wall_n1_c"><pose>-0.75 1.25 0.25 0 0 0</pose><geometry><box><size>1.1 0.1 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
         
@@ -48,7 +56,7 @@
         <collision name="wall_n2_c"><pose>0.75 1.25 0.25 0 0 0</pose><geometry><box><size>1.1 0.1 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -56,7 +64,7 @@
         <collision name="wall_s1_c"><pose>-0.75 -1.25 0.25 0 0 0</pose><geometry><box><size>1.1 0.1 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -64,7 +72,7 @@
         <collision name="wall_s2_c"><pose>0.75 -1.25 0.25 0 0 0</pose><geometry><box><size>1.1 0.1 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
         
@@ -72,7 +80,7 @@
         <collision name="wall_w_c"><pose>-1.25 0 0.25 0 0 0</pose><geometry><box><size>0.1 2.6 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
         
@@ -80,7 +88,7 @@
         <collision name="wall_e_c"><pose>1.25 0 0.25 0 0 0</pose><geometry><box><size>0.1 2.6 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -88,7 +96,7 @@
         <collision name="in_dropL_c"><pose>-0.25 1.0 0.25 0 0 0</pose><geometry><box><size>0.1 0.6 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -96,7 +104,7 @@
         <collision name="in_dropR_c"><pose>0.25 1.0 0.25 0 0 0</pose><geometry><box><size>0.1 0.6 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -104,7 +112,7 @@
         <collision name="in_uLegL_c"><pose>-0.75 0.5 0.25 0 0 0</pose><geometry><box><size>0.1 0.6 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -112,7 +120,7 @@
         <collision name="in_uLegR_c"><pose>0.75 0.5 0.25 0 0 0</pose><geometry><box><size>0.1 0.6 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -120,7 +128,7 @@
         <collision name="in_uBase_c"><pose>0 0.25 0.25 0 0 0</pose><geometry><box><size>1.6 0.1 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -128,7 +136,7 @@
         <collision name="in_centerDrop_c"><pose>0.25 -0.25 0.25 0 0 0</pose><geometry><box><size>0.1 1.1 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -136,7 +144,7 @@
         <collision name="in_midHoriz_c"><pose>-0.75 -0.25 0.25 0 0 0</pose><geometry><box><size>1.1 0.1 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -144,7 +152,7 @@
         <collision name="in_lHoriz_c"><pose>-0.25 -0.75 0.25 0 0 0</pose><geometry><box><size>1.1 0.1 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -152,7 +160,7 @@
         <collision name="in_lDrop_c"><pose>-0.25 -1.0 0.25 0 0 0</pose><geometry><box><size>0.1 0.6 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
@@ -160,7 +168,7 @@
         <collision name="in_rightVert_c"><pose>0.75 -0.75 0.25 0 0 0</pose><geometry><box><size>0.1 1.1 0.5</size></box></geometry>  <surface>
     <contact>
       <category_bitmask>0x01</category_bitmask>
-      <collide_bitmask>0x02</collide_bitmask>
+      <collide_bitmask>0xFFFF</collide_bitmask>
     </contact>
   </surface></collision>
 
