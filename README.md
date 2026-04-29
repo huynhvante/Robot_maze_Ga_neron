@@ -20,3 +20,5 @@ lưu biến tốt nhất để lần sau train tiếp thì sử dụng các bi�
 lưu ý: các robot spaw vào môi trường phải đi xuyên qua nhau được, không coi nhau là vật cản và chỉ va chạm được với đất và tường 
 coi tường mê cung là vật cản và mạng nerron phải có 4 đầu ra để điều khiển 4 bánh xe chứ không dùng vận tốc góc để điều khiển
 
+di chuyển chậm đụng tường là phải chết không được bám tường đi tiếp
+fitness không thay đổi 
